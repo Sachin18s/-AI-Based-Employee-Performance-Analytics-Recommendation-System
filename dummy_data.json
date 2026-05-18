@@ -1,0 +1,42 @@
+[
+    {
+      "name": "Alice Johnson",
+      "email": "alice@example.com",
+      "department": "Engineering",
+      "skills": ["React", "Node.js", "MongoDB"],
+      "performanceScore": 92,
+      "experience": 4
+    },
+    {
+      "name": "Bob Smith",
+      "email": "bob@example.com",
+      "department": "Sales",
+      "skills": ["Communication", "Negotiation"],
+      "performanceScore": 85,
+      "experience": 3
+    },
+    {
+      "name": "Charlie Davis",
+      "email": "charlie@example.com",
+      "department": "Design",
+      "skills": ["Figma", "UI/UX", "Adobe XD"],
+      "performanceScore": 78,
+      "experience": 2
+    },
+    {
+      "name": "Diana Ross",
+      "email": "diana@example.com",
+      "department": "Engineering",
+      "skills": ["Python", "Django", "PostgreSQL"],
+      "performanceScore": 88,
+      "experience": 5
+    },
+    {
+      "name": "Evan Wright",
+      "email": "evan@example.com",
+      "department": "Marketing",
+      "skills": ["SEO", "Content Strategy"],
+      "performanceScore": 95,
+      "experience": 6
+    }
+  ]
